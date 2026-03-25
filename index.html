@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusMatch</title>
+  <link rel="icon" type="image/svg+xml" href="logo-campusmatch.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <img src="logo-campusmatch.svg" alt="Logo CampusMatch" class="brand-logo">
+    <span>CampusMatch</span>
+  </header>
+
+  <main>
+    <section id="startupSection" class="screen startup-screen hidden">
+      <div class="startup-card">
+        <img src="logo-campusmatch.svg" alt="Logo CampusMatch" class="auth-logo">
+        <p>Carregando CampusMatch...</p>
+      </div>
+    </section>
+
+    <section id="authSection" class="screen auth-screen">
+      <div class="auth-card">
+        <div class="auth-brand">
+          <img src="logo-campusmatch.svg" alt="Logo CampusMatch" class="auth-logo">
+          <strong>CampusMatch</strong>
+        </div>
+        <h1>Login UNIT</h1>
+        <p class="subtitle">Somente e-mail <strong>@souunit.com.br</strong></p>
+
+        <div class="auth-tabs">
+          <button id="tabLogin" class="tab-btn active" type="button">Entrar</button>
+          <button id="tabRegister" class="tab-btn" type="button">Criar conta</button>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <input type="email" id="loginEmail" placeholder="seuemail@souunit.com.br" required>
+          <input type="password" id="loginPassword" placeholder="Senha" required>
+          <button class="primary" type="submit">Entrar</button>
+        </form>
+
+        <form id="registerForm" class="auth-form hidden">
+          <input type="email" id="registerEmail" placeholder="seuemail@souunit.com.br" required>
+          <input type="password" id="registerPassword" placeholder="Senha (mínimo 6)" minlength="6" required>
+          <label class="checkline">
+            <input type="checkbox" id="termsCheck" required>
+            <span>Li e aceito os termos e a política de privacidade.</span>
+          </label>
+          <button class="primary" type="submit">Criar conta</button>
+        </form>
+
+        <p class="legal-links">
+          <a href="termos.html" target="_blank" rel="noopener noreferrer">Termos de Uso</a>
+          <span>•</span>
+          <a href="privacidade.html" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>
+        </p>
+
+        <p id="authMessage" class="message"></p>
+      </div>
+    </section>
+
+    <section id="appSection" class="screen hidden">
+      <section id="discoverSection" class="page active-page">
+        <article id="discoverCard" class="discover-card"></article>
+        <div class="actions-row">
+          <button id="undoBtn" class="action-btn undo" type="button" disabled>Voltar</button>
+          <button id="passBtn" class="action-btn pass" type="button">Passar</button>
+          <button id="likeBtn" class="action-btn like" type="button">Curtir</button>
+        </div>
+      </section>
+
+      <section id="matchesSection" class="page hidden">
+        <h2>Matches</h2>
+        <div id="matchesList" class="matches-list"></div>
+        <div id="matchProfilePreview" class="match-profile-preview hidden">
+          <div class="chat-header-row">
+            <button id="closeMatchProfileBtn" class="secondary" type="button">Fechar perfil</button>
+          </div>
+          <article id="matchProfileCard" class="discover-card"></article>
+        </div>
+      </section>
+
+      <section id="chatSection" class="page hidden">
+        <div class="chat-header-row">
+          <button id="backToMatchesBtn" class="secondary" type="button">Voltar</button>
+          <h2 id="chatTitle">Chat</h2>
+        </div>
+        <div id="chatMessages" class="chat-messages"></div>
+        <form id="chatForm" class="chat-form">
+          <input type="text" id="chatInput" maxlength="500" placeholder="Mensagem" required>
+          <button class="primary" type="submit">Enviar</button>
+        </form>
+      </section>
+
+      <section id="profileSection" class="page hidden">
+        <h2>Perfil</h2>
+
+        <div class="profile-tabs">
+          <button id="profileTabView" class="tab-btn active" type="button">Meu Perfil</button>
+          <button id="profileTabEdit" class="tab-btn" type="button">Alterar Perfil</button>
+        </div>
+
+        <div id="profileViewPane" class="profile-pane">
+          <article id="myProfileCard" class="discover-card my-profile-card"></article>
+        </div>
+
+        <div id="profileEditPane" class="profile-pane hidden">
+          <form id="profileForm" class="profile-form">
+            <input type="text" id="profileName" placeholder="Nome" required>
+            <input type="text" id="profileCourse" placeholder="Curso" required>
+            <input type="text" id="profileSemester" placeholder="Semestre" required>
+            <textarea id="profileBio" rows="3" placeholder="Bio" required></textarea>
+            <input type="url" id="profilePhotoUrl" placeholder="URL da foto (opcional)">
+            <input type="file" id="profilePhotoFile" accept="image/*">
+            <button class="primary" type="submit">Salvar Perfil</button>
+          </form>
+          <p id="profileMessage" class="message"></p>
+        </div>
+      </section>
+
+      <nav class="bottom-nav">
+        <button id="navDiscover" class="nav-btn active" type="button">Descobrir</button>
+        <button id="navMatches" class="nav-btn" type="button">Matches</button>
+        <button id="navChat" class="nav-btn" type="button">Chat</button>
+        <button id="navProfile" class="nav-btn" type="button">Perfil</button>
+      </nav>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

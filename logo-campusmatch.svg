@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="CampusMatch">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f57d6"/>
+      <stop offset="100%" stop-color="#3ca4ff"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff5a6d"/>
+      <stop offset="100%" stop-color="#ff7e5f"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="56" fill="url(#g1)"/>
+  <path d="M80 88c14 0 26 12 26 26s-12 26-26 26-26-12-26-26 12-26 26-26Zm96 0c14 0 26 12 26 26s-12 26-26 26-26-12-26-26 12-26 26-26Z" fill="#fff" opacity=".92"/>
+  <path d="M128 182c-7-11-22-17-34-17-19 0-36 13-42 31h152c-6-18-23-31-42-31-12 0-27 6-34 17Z" fill="#fff" opacity=".9"/>
+  <path d="M128 77c9-15 28-20 40-9 12 10 12 29 0 42l-40 36-40-36c-12-13-12-32 0-42 12-11 31-6 40 9Z" fill="url(#g2)"/>
+</svg>
